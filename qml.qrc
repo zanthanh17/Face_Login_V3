@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>login.qml</file>
+        <file>setting.qml</file>
+        <file>setting_admin.qml</file>
+        <file>dialog_password_auth.qml</file>
+        <file>assets/icons/btn_back.png</file>
+        <file>assets/icons/btn_auth.png</file>
+        <file>assets/icons/edit_network.png</file>
+        <file>assets/icons/edit_face.png</file>
+        <file>assets/icons/wifi.png</file>
+        <file>assets/icons/portrait-circle.png</file>
+        <file>assets/icons/success-check.png</file>
+        <file>assets/icons/face-frame.png</file>
+        <file>assets/icons/setting.png</file>
+        <file>assets/icons/logo.png</file>
+        <file>assets/images/user_bg.png</file>
+        <file>assets/images/user.png</file>
+        <file>dialog_success.qml</file>
+        <file>dialog_failed.qml</file>
+    </qresource>
+</RCC>
