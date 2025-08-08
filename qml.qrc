@@ -15,9 +15,12 @@
         <file>assets/icons/face-frame.png</file>
         <file>assets/icons/setting.png</file>
         <file>assets/icons/logo.png</file>
+        <file>assets/icons/search.png</file>
         <file>assets/images/user_bg.png</file>
         <file>assets/images/user.png</file>
         <file>dialog_success.qml</file>
         <file>dialog_failed.qml</file>
+        <file>edit_face.qml</file>
+        <file>user_infor.qml</file>
     </qresource>
 </RCC>

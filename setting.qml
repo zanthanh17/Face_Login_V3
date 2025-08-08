@@ -93,7 +93,7 @@ Item {
         }
 
         Item { Layout.fillWidth: true }
-        Text { text: "Setting"; anchors.verticalCenter: parent.verticalCenter; font.pixelSize: 24; font.bold: true }
+        Text { text: "Setting"; Layout.alignment: Qt.AlignVCenter; font.pixelSize: 24; font.bold: true }
         Item { Layout.fillWidth: true }
     }
 

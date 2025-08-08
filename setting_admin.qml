@@ -18,6 +18,7 @@ Item {
     property color frameGray: "#cfd3d6"
     
     signal backRequested()
+    signal editFaceRequested()
     
     // Header
     Item {
@@ -150,7 +151,7 @@ Item {
                     anchors.fill: parent
                     hoverEnabled: true
                     cursorShape: Qt.PointingHandCursor
-                    onClicked: console.log("Edit User Info clicked")
+                    onClicked: editFaceRequested()
                 }
             }
             

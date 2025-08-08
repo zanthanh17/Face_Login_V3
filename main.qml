@@ -21,7 +21,6 @@ Window {
     Component {
         id: loginComponent
         Item {
-            anchors.fill: parent
             Loader {
                 id: loginLoader
                 anchors.fill: parent
@@ -40,7 +39,6 @@ Window {
     Component {
         id: settingsComponent
         Item {
-            anchors.fill: parent
             Loader {
                 id: settingsLoader
                 anchors.fill: parent
@@ -63,7 +61,6 @@ Window {
     Component {
         id: settingAdminComponent
         Item {
-            anchors.fill: parent
             Loader {
                 id: settingAdminLoader
                 anchors.fill: parent
@@ -73,6 +70,54 @@ Window {
                         settingAdminLoader.item.backRequested.connect(function() {
                             stack.pop()
                         })
+                        settingAdminLoader.item.editFaceRequested.connect(function() {
+                            stack.push(editFaceComponent)
+                        })
+                    }
+                }
+            }
+        }
+    }
+
+    Component {
+        id: editFaceComponent
+        Item {
+            Loader {
+                id: editFaceLoader
+                anchors.fill: parent
+                source: "qrc:/edit_face.qml"
+                onLoaded: {
+                    if (editFaceLoader.item) {
+                        editFaceLoader.item.backRequested.connect(function() {
+                            stack.pop()
+                        })
+                        editFaceLoader.item.userSelected.connect(function(user) {
+                            stack.push(userInfoComponent, {"userData": user})
+                        })
+                    }
+                }
+            }
+        }
+    }
+
+    Component {
+        id: userInfoComponent
+        Item {
+            property var userData: null
+            
+            Loader {
+                id: userInfoLoader
+                anchors.fill: parent
+                source: "qrc:/user_infor.qml"
+                onLoaded: {
+                    if (userInfoLoader.item) {
+                        userInfoLoader.item.backRequested.connect(function() {
+                            stack.pop()
+                        })
+                        // Pass user data to the component
+                        if (userData) {
+                            userInfoLoader.item.userData = userData
+                        }
                     }
                 }
             }

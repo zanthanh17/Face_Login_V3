@@ -159,9 +159,6 @@ Item {
                 bottomMargin: 12
             }
             color: mutedText
-            text: "Tap inside frame for success, outside for failed"
-            font.pixelSize: 12
-            elide: Text.ElideRight
         }
 
         // Success dialog overlay
