@@ -1,0 +1,10 @@
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/pbl5_facelogin.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/pbl5_facelogin_qmlimportscan.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/pbl5_facelogin_autogen_timestamp_deps.dir
+D:/User_Space/Class/pbl5_facelogin/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/pbl5_facelogin_autogen.dir
